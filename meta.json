@@ -1,0 +1,22 @@
+{
+ "flows": [
+  {"channel": "YouTube", "ad": "college literally isn’t real anymore", "headline": "It listens to the prof. You keep the notes.", "paywall_opens_on": "your “Great for college students” review, Yearly Pro at $1.54 a week next to $6.99 Weekly", "note": "a sample lecture becomes a flashcard before any price"},
+  {"channel": "YouTube", "ad": "Guess what? We don’t need hands to take notes anymore", "headline": "No hands needed. Notes for every meeting.", "paywall_opens_on": "“3 Days Free”, shown as Today, Day 2, Day 3", "note": "a sample meeting becomes Meeting Minutes and action items"},
+  {"channel": "Google", "ad": "From Voice to Notes, Instantly.", "headline": "From Voice to Notes, Instantly.", "paywall_opens_on": "“Your first note is ready”", "note": "asks what they record first and in which language"}
+ ],
+ "today": {"text": "every install meets Apple’s tracking prompt, three feature screens and the reviews, then one “3 Days Free” paywall at $79.99 a year", "source": "audit_frames"},
+ "prices": {"yearly": "$79.99", "weekly": "$6.99", "offer": "$39.99 a year", "trial": "3 days", "source": "US App Store listing (in-app purchases); their paywall as recorded"},
+ "asks": [],
+ "paywall": {"headline": "3 Days Free", "uses_answers": false},
+ "rebuild": "each ad opens its own first launch: the ad’s line first, one question, a first note before the price, and one offer on close",
+ "ideas": [
+  {"n": 1, "title": "Open on the ad’s promise", "screen": "Arrive", "outcome": "CR +5–10%"},
+  {"n": 2, "title": "Ask one question: what they record", "screen": "One question", "outcome": "CR +5–10%"},
+  {"n": 3, "title": "A first note before the price", "screen": "First win", "outcome": "CR +10–20%"},
+  {"n": 4, "title": "Price the year against the week", "screen": "Paywall", "outcome": "ARPU +5–10%"},
+  {"n": 5, "title": "Catch the people who close it", "screen": "On close", "outcome": "CR +3–8%"}
+ ],
+ "outcome": {"purchases": "+10–20%", "arpu": "+5–10%"},
+ "languages": ["en", "ja"],
+ "liveUrl": "https://eddieatadapty.github.io/magictool-voice-recorder-flow-rebuild/"
+}
